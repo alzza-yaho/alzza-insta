@@ -1,18 +1,18 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T02:57+09:00",
- "date": "2026-12-23",
- "previous_date": "2026-12-20",
+ "generated_at": "2026-12-27T01:50+09:00",
+ "date": "2026-12-27",
+ "previous_date": "2026-12-23",
  "hints_hash": "011aa3e27a5a",
  "new_flag": true,
  "watch_file": "watch-2026Q4.txt",
  "counts": {
   "hints": 64,
-  "extra": 9,
+  "extra": 10,
   "hints_per_call": 1,
-  "pool": 12227,
-  "in_topic": 2860,
-  "searchad_calls": 73,
+  "pool": 12677,
+  "in_topic": 2948,
+  "searchad_calls": 74,
   "datalab_calls": 0
  },
  "datalab": {
@@ -26,100 +26,151 @@
   {
    "keyword": "신축아파트청약",
    "category": "청약·주거",
-   "volume": 605,
+   "volume": 1645,
    "pc": 5,
-   "mobile": 600,
-   "delta": 1.469,
+   "mobile": 1640,
+   "delta": 1.719,
    "is_new": false,
    "related": 0
   },
   {
-   "keyword": "연금저축신탁",
-   "category": "세금·환급",
-   "volume": 1280,
-   "pc": 980,
-   "mobile": 300,
-   "delta": 0.58,
+   "keyword": "서민금융",
+   "category": "청년·금융",
+   "volume": 3680,
+   "pc": 1090,
+   "mobile": 2590,
+   "delta": 0.187,
    "is_new": false,
-   "related": 0
+   "related": 8
   },
   {
    "keyword": "자동차세",
    "category": "세금·환급",
-   "volume": 106500,
-   "pc": 24200,
-   "mobile": 82300,
-   "delta": 0.159,
+   "volume": 127000,
+   "pc": 30000,
+   "mobile": 97000,
+   "delta": 0.192,
    "is_new": false,
    "related": 3
   },
   {
    "keyword": "난방비지원",
    "category": "생활요금",
-   "volume": 1800,
-   "pc": 410,
-   "mobile": 1390,
-   "delta": 0.374,
+   "volume": 2670,
+   "pc": 450,
+   "mobile": 2220,
+   "delta": 0.483,
    "is_new": false,
    "related": 2
   },
   {
-   "keyword": "신혼부부청약",
-   "category": "청약·주거",
-   "volume": 2000,
-   "pc": 590,
-   "mobile": 1410,
-   "delta": 0.274,
-   "is_new": false,
-   "related": 0
-  },
-  {
-   "keyword": "구리청약",
-   "category": "청약·주거",
-   "volume": 610,
-   "pc": 170,
-   "mobile": 440,
-   "delta": 0.245,
-   "is_new": false,
-   "related": 0
-  },
-  {
-   "keyword": "국세청홈텍스근로장려금",
-   "category": "세금·환급",
-   "volume": 2790,
-   "pc": 440,
-   "mobile": 2350,
-   "delta": 0.172,
-   "is_new": false,
-   "related": 0
-  },
-  {
    "keyword": "연금저축추천",
    "category": "세금·환급",
-   "volume": 1910,
-   "pc": 520,
-   "mobile": 1390,
-   "delta": 0.165,
+   "volume": 2580,
+   "pc": 610,
+   "mobile": 1970,
+   "delta": 0.351,
    "is_new": false,
    "related": 0
   },
   {
-   "keyword": "개인연말정산방법",
+   "keyword": "연말정산간소화",
    "category": "세금·환급",
-   "volume": 1270,
-   "pc": 200,
-   "mobile": 1070,
-   "delta": 0.165,
+   "volume": 16440,
+   "pc": 10400,
+   "mobile": 6040,
+   "delta": 0.155,
+   "is_new": false,
+   "related": 4
+  },
+  {
+   "keyword": "청년지원사업",
+   "category": "청년·금융",
+   "volume": 1540,
+   "pc": 520,
+   "mobile": 1020,
+   "delta": 0.242,
    "is_new": false,
    "related": 0
   },
   {
-   "keyword": "안산청약",
+   "keyword": "공공임대주택",
    "category": "청약·주거",
-   "volume": 640,
-   "pc": 200,
-   "mobile": 440,
-   "delta": 0.164,
+   "volume": 11750,
+   "pc": 2980,
+   "mobile": 8770,
+   "delta": 0.218,
+   "is_new": false,
+   "related": 9,
+   "root": "공공임대"
+  },
+  {
+   "keyword": "1월부가세신고",
+   "category": "세금·환급",
+   "volume": 540,
+   "pc": 180,
+   "mobile": 360,
+   "delta": 0.227,
+   "is_new": false,
+   "related": 0
+  },
+  {
+   "keyword": "청년중소기업대출",
+   "category": "청년·금융",
+   "volume": 600,
+   "pc": 170,
+   "mobile": 430,
+   "delta": 0.224,
+   "is_new": false,
+   "related": 0
+  },
+  {
+   "keyword": "청약통장대출",
+   "category": "청약·주거",
+   "volume": 1740,
+   "pc": 980,
+   "mobile": 760,
+   "delta": 0.208,
+   "is_new": false,
+   "related": 0
+  },
+  {
+   "keyword": "연말정산환급금계산",
+   "category": "세금·환급",
+   "volume": 610,
+   "pc": 270,
+   "mobile": 340,
+   "delta": 0.196,
+   "is_new": false,
+   "related": 1
+  },
+  {
+   "keyword": "12월퇴사자연말정산",
+   "category": "세금·환급",
+   "volume": 740,
+   "pc": 380,
+   "mobile": 360,
+   "delta": 0.194,
+   "is_new": false,
+   "related": 0
+  },
+  {
+   "keyword": "연말정산기간",
+   "category": "세금·환급",
+   "volume": 70600,
+   "pc": 16200,
+   "mobile": 54400,
+   "delta": 0.189,
+   "is_new": false,
+   "related": 0
+  },
+  {
+   "keyword": "연금세액공제",
+   "category": "세금·환급",
+   "volume": 1090,
+   "pc": 300,
+   "mobile": 790,
+   "delta": 0.185,
    "is_new": false,
    "related": 0
   }
@@ -128,10 +179,10 @@
   {
    "keyword": "고향사랑기부제",
    "category": "세금·환급",
-   "volume": 710800,
-   "pc": 208600,
-   "mobile": 502200,
-   "delta": 0.053,
+   "volume": 763400,
+   "pc": 218600,
+   "mobile": 544800,
+   "delta": 0.074,
    "is_new": false,
    "related": 0,
    "root": "고향사랑기부"
@@ -139,132 +190,131 @@
   {
    "keyword": "모두의카드",
    "category": "생활요금",
-   "volume": 307700,
-   "pc": 55500,
-   "mobile": 252200,
-   "delta": 0.032,
+   "volume": 319600,
+   "pc": 56600,
+   "mobile": 263000,
+   "delta": 0.039,
    "is_new": false,
    "related": 0
   },
   {
    "keyword": "국민연금",
    "category": "지원금·복지",
-   "volume": 305100,
-   "pc": 123600,
-   "mobile": 181500,
-   "delta": 0.0,
+   "volume": 299700,
+   "pc": 121100,
+   "mobile": 178600,
+   "delta": -0.018,
    "is_new": false,
    "related": 2
   },
   {
-   "keyword": "국가장학금",
-   "category": "지원금·복지",
-   "volume": 294300,
-   "pc": 77000,
-   "mobile": 217300,
-   "delta": 0.029,
-   "is_new": false,
-   "related": 0
-  },
-  {
    "keyword": "문화누리카드",
    "category": "지원금·복지",
-   "volume": 221400,
-   "pc": 44700,
-   "mobile": 176700,
-   "delta": 0.041,
+   "volume": 232600,
+   "pc": 46300,
+   "mobile": 186300,
+   "delta": 0.051,
    "is_new": false,
    "related": 19
   },
   {
-   "keyword": "근로장려금",
-   "category": "세금·환급",
-   "volume": 212900,
-   "pc": 35900,
-   "mobile": 177000,
-   "delta": 0.029,
-   "is_new": false,
-   "related": 22
-  },
-  {
-   "keyword": "청년문화예술패스",
-   "category": "청년·금융",
-   "volume": 210600,
-   "pc": 16400,
-   "mobile": 194200,
-   "delta": 0.056,
+   "keyword": "국가장학금",
+   "category": "지원금·복지",
+   "volume": 230400,
+   "pc": 65600,
+   "mobile": 164800,
+   "delta": -0.217,
    "is_new": false,
    "related": 0
   },
   {
    "keyword": "청년미래적금",
    "category": "청년·금융",
-   "volume": 198600,
-   "pc": 33900,
-   "mobile": 164700,
-   "delta": -0.04,
+   "volume": 212300,
+   "pc": 39100,
+   "mobile": 173200,
+   "delta": 0.069,
    "is_new": false,
    "related": 0
   },
   {
+   "keyword": "청년문화예술패스",
+   "category": "청년·금융",
+   "volume": 210400,
+   "pc": 16700,
+   "mobile": 193700,
+   "delta": -0.001,
+   "is_new": false,
+   "related": 0
+  },
+  {
+   "keyword": "근로장려금",
+   "category": "세금·환급",
+   "volume": 208000,
+   "pc": 34400,
+   "mobile": 173600,
+   "delta": -0.023,
+   "is_new": false,
+   "related": 22
+  },
+  {
+   "keyword": "연말정산",
+   "category": "세금·환급",
+   "volume": 185700,
+   "pc": 78500,
+   "mobile": 107200,
+   "delta": 0.121,
+   "is_new": false,
+   "related": 95
+  },
+  {
    "keyword": "K패스",
    "category": "생활요금",
-   "volume": 171800,
-   "pc": 26200,
-   "mobile": 145600,
-   "delta": -0.01,
+   "volume": 168300,
+   "pc": 25700,
+   "mobile": 142600,
+   "delta": -0.02,
    "is_new": false,
    "related": 43
   },
   {
-   "keyword": "연말정산미리보기",
-   "category": "세금·환급",
-   "volume": 169300,
-   "pc": 90600,
-   "mobile": 78700,
-   "delta": 0.022,
-   "is_new": false,
-   "related": 94,
-   "root": "연말정산"
-  },
-  {
    "keyword": "실업급여조건",
    "category": "지원금·복지",
-   "volume": 132400,
-   "pc": 26200,
-   "mobile": 106200,
-   "delta": -0.004,
+   "volume": 130100,
+   "pc": 25400,
+   "mobile": 104700,
+   "delta": -0.017,
    "is_new": false,
    "related": 51,
    "root": "실업급여"
   },
   {
-   "keyword": "종부세",
-   "category": "세금·환급",
-   "volume": 114700,
-   "pc": 26400,
-   "mobile": 88300,
-   "delta": -0.007,
-   "is_new": false,
-   "related": 5
-  },
-  {
    "keyword": "자동차세",
    "category": "세금·환급",
-   "volume": 106500,
-   "pc": 24200,
-   "mobile": 82300,
-   "delta": 0.159,
+   "volume": 127000,
+   "pc": 30000,
+   "mobile": 97000,
+   "delta": 0.192,
    "is_new": false,
    "related": 3
+  },
+  {
+   "keyword": "종부세",
+   "category": "세금·환급",
+   "volume": 103500,
+   "pc": 23400,
+   "mobile": 80100,
+   "delta": -0.098,
+   "is_new": false,
+   "related": 5
   },
   {
    "keyword": "부가세계산기",
    "category": "세금·환급",
    "volume": 93800,
-   "pc": 66400,
-   "mobile": 27400,
-   "delta": -0.021,
+   "pc": 66200,
+   "mobile": 27600,
+   "delta": 0.0,
    "is_new": false,
    "related": 75,
    "root": "부가세"
@@ -272,71 +322,71 @@
   {
    "keyword": "신생아특례대출",
    "category": "청약·주거",
-   "volume": 93600,
-   "pc": 20800,
-   "mobile": 72800,
-   "delta": 0.006,
+   "volume": 91000,
+   "pc": 20000,
+   "mobile": 71000,
+   "delta": -0.028,
    "is_new": false,
    "related": 0
   },
   {
-   "keyword": "고용보험",
-   "category": "지원금·복지",
-   "volume": 81200,
-   "pc": 39800,
-   "mobile": 41400,
-   "delta": -0.007,
-   "is_new": false,
-   "related": 16
-  },
-  {
    "keyword": "에너지바우처",
    "category": "지원금·복지",
-   "volume": 80700,
-   "pc": 16000,
-   "mobile": 64700,
-   "delta": -0.011,
+   "volume": 80900,
+   "pc": 15700,
+   "mobile": 65200,
+   "delta": 0.002,
    "is_new": false,
    "related": 4
   },
   {
+   "keyword": "고용보험",
+   "category": "지원금·복지",
+   "volume": 80500,
+   "pc": 38800,
+   "mobile": 41700,
+   "delta": -0.009,
+   "is_new": false,
+   "related": 16
+  },
+  {
    "keyword": "주휴수당계산기",
    "category": "지원금·복지",
-   "volume": 68100,
-   "pc": 11800,
-   "mobile": 56300,
-   "delta": 0.007,
+   "volume": 67800,
+   "pc": 11600,
+   "mobile": 56200,
+   "delta": -0.004,
    "is_new": false,
    "related": 3,
    "root": "주휴수당"
   },
   {
-   "keyword": "행복주택",
-   "category": "청약·주거",
-   "volume": 65300,
-   "pc": 20700,
-   "mobile": 44600,
-   "delta": 0.011,
-   "is_new": false,
-   "related": 3
-  },
-  {
    "keyword": "LH임대주택",
    "category": "청약·주거",
-   "volume": 64800,
-   "pc": 19500,
+   "volume": 64900,
+   "pc": 19600,
    "mobile": 45300,
-   "delta": -0.041,
+   "delta": 0.002,
    "is_new": false,
    "related": 2
   },
   {
+   "keyword": "행복주택",
+   "category": "청약·주거",
+   "volume": 64500,
+   "pc": 20300,
+   "mobile": 44200,
+   "delta": -0.012,
+   "is_new": false,
+   "related": 3
+  },
+  {
    "keyword": "청년월세지원",
    "category": "청년·금융",
-   "volume": 60100,
-   "pc": 10000,
-   "mobile": 50100,
-   "delta": 0.022,
+   "volume": 59280,
+   "pc": 9880,
+   "mobile": 49400,
+   "delta": -0.014,
    "is_new": false,
    "related": 2,
    "root": "청년월세"
@@ -344,132 +394,133 @@
   {
    "keyword": "최저임금",
    "category": "달라지는 제도",
-   "volume": 59000,
-   "pc": 27100,
+   "volume": 58700,
+   "pc": 26800,
    "mobile": 31900,
-   "delta": 0.002,
+   "delta": -0.005,
    "is_new": false,
    "related": 3
   },
   {
-   "keyword": "종합부동산세",
-   "category": "세금·환급",
-   "volume": 58600,
-   "pc": 19200,
-   "mobile": 39400,
-   "delta": -0.003,
+   "keyword": "디딤돌대출",
+   "category": "청약·주거",
+   "volume": 56500,
+   "pc": 18500,
+   "mobile": 38000,
+   "delta": -0.024,
    "is_new": false,
    "related": 2
   },
   {
-   "keyword": "디딤돌대출",
-   "category": "청약·주거",
-   "volume": 57900,
-   "pc": 19000,
-   "mobile": 38900,
-   "delta": 0.002,
+   "keyword": "종합부동산세",
+   "category": "세금·환급",
+   "volume": 51500,
+   "pc": 16600,
+   "mobile": 34900,
+   "delta": -0.121,
    "is_new": false,
    "related": 2
   },
   {
    "keyword": "LH행복주택",
    "category": "청약·주거",
-   "volume": 52600,
-   "pc": 19300,
-   "mobile": 33300,
-   "delta": -0.009,
+   "volume": 50200,
+   "pc": 18500,
+   "mobile": 31700,
+   "delta": -0.046,
    "is_new": false,
    "related": 0
   },
   {
    "keyword": "보금자리론",
    "category": "청약·주거",
-   "volume": 52000,
-   "pc": 23600,
-   "mobile": 28400,
-   "delta": -0.008,
+   "volume": 50200,
+   "pc": 22800,
+   "mobile": 27400,
+   "delta": -0.035,
    "is_new": false,
    "related": 1
   },
   {
    "keyword": "국민행복카드",
    "category": "지원금·복지",
-   "volume": 49600,
-   "pc": 11400,
+   "volume": 49300,
+   "pc": 11100,
    "mobile": 38200,
-   "delta": -0.002,
+   "delta": -0.006,
    "is_new": false,
    "related": 57
   },
   {
    "keyword": "LH청년주택",
    "category": "청약·주거",
-   "volume": 48900,
-   "pc": 12400,
-   "mobile": 36500,
-   "delta": 0.023,
+   "volume": 48400,
+   "pc": 12300,
+   "mobile": 36100,
+   "delta": -0.01,
    "is_new": false,
    "related": 0
   },
   {
    "keyword": "LH청약",
    "category": "청약·주거",
-   "volume": 43360,
-   "pc": 34700,
-   "mobile": 8660,
-   "delta": -0.002,
+   "volume": 42310,
+   "pc": 33700,
+   "mobile": 8610,
+   "delta": -0.024,
    "is_new": false,
    "related": 0
   },
   {
-   "keyword": "아동수당",
-   "category": "지원금·복지",
-   "volume": 42330,
-   "pc": 6730,
-   "mobile": 35600,
-   "delta": -0.036,
+   "keyword": "IRP계좌",
+   "category": "세금·환급",
+   "volume": 41480,
+   "pc": 9180,
+   "mobile": 32300,
+   "delta": 0.053,
    "is_new": false,
-   "related": 0
+   "related": 44,
+   "root": "IRP"
   }
  ],
  "watch": [
   {
    "keyword": "모두의카드",
-   "volume": 307700,
+   "volume": 319600,
    "tiny": false,
-   "delta": 0.032,
+   "delta": 0.039,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "청년전세대출",
-   "volume": 34820,
+   "volume": 34680,
    "tiny": false,
-   "delta": 0.0,
+   "delta": -0.004,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "보금자리론",
-   "volume": 52000,
+   "volume": 50200,
    "tiny": false,
-   "delta": -0.008,
+   "delta": -0.035,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "에너지바우처",
-   "volume": 80700,
+   "volume": 80900,
    "tiny": false,
-   "delta": -0.011,
+   "delta": 0.002,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "기준중위소득",
-   "volume": 3330,
+   "volume": 3160,
    "tiny": false,
-   "delta": 0.003,
+   "delta": -0.051,
    "is_new": false,
    "trend": null
   },
@@ -485,15 +536,15 @@
    "keyword": "청약통장전환",
    "volume": 200,
    "tiny": false,
-   "delta": 0.053,
+   "delta": 0.0,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "3기신도시",
-   "volume": 9230,
+   "volume": 8720,
    "tiny": false,
-   "delta": -0.027,
+   "delta": -0.055,
    "is_new": false,
    "trend": null
   },
@@ -515,81 +566,81 @@
   },
   {
    "keyword": "아동수당",
-   "volume": 42330,
+   "volume": 37820,
    "tiny": false,
-   "delta": -0.036,
+   "delta": -0.107,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "첫만남이용권",
-   "volume": 27430,
+   "volume": 27140,
    "tiny": false,
-   "delta": -0.004,
+   "delta": -0.011,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "근로장려금",
-   "volume": 212900,
+   "volume": 208000,
    "tiny": false,
-   "delta": 0.029,
+   "delta": -0.023,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "청년문화예술패스",
-   "volume": 210600,
+   "volume": 210400,
    "tiny": false,
-   "delta": 0.056,
+   "delta": -0.001,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "고향사랑기부제",
-   "volume": 710800,
+   "volume": 763400,
    "tiny": false,
-   "delta": 0.053,
+   "delta": 0.074,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "문화누리카드",
-   "volume": 221400,
+   "volume": 232600,
    "tiny": false,
-   "delta": 0.041,
+   "delta": 0.051,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "디딤돌대출",
-   "volume": 57900,
+   "volume": 56500,
    "tiny": false,
-   "delta": 0.002,
+   "delta": -0.024,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "버팀목대출",
-   "volume": 5040,
+   "volume": 5110,
    "tiny": false,
-   "delta": -0.016,
+   "delta": 0.014,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "신생아특례대출",
-   "volume": 93600,
+   "volume": 91000,
    "tiny": false,
-   "delta": 0.006,
+   "delta": -0.028,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "청년월세지원",
-   "volume": 60100,
+   "volume": 59280,
    "tiny": false,
-   "delta": 0.022,
+   "delta": -0.014,
    "is_new": false,
    "trend": null
   },
@@ -603,57 +654,57 @@
   },
   {
    "keyword": "연말정산미리보기",
-   "volume": 169300,
+   "volume": 168900,
    "tiny": false,
-   "delta": 0.022,
+   "delta": -0.002,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "최저임금",
-   "volume": 59000,
+   "volume": 58700,
    "tiny": false,
-   "delta": 0.002,
+   "delta": -0.005,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "전세사기",
-   "volume": 5570,
+   "volume": 5390,
    "tiny": false,
-   "delta": 0.004,
+   "delta": -0.032,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "국가장학금",
-   "volume": 294300,
+   "volume": 230400,
    "tiny": false,
-   "delta": 0.029,
+   "delta": -0.217,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "노인일자리",
-   "volume": 35190,
+   "volume": 34220,
    "tiny": false,
-   "delta": 0.006,
+   "delta": -0.028,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "종합부동산세",
-   "volume": 58600,
+   "volume": 51500,
    "tiny": false,
-   "delta": -0.003,
+   "delta": -0.121,
    "is_new": false,
    "trend": null
   },
   {
    "keyword": "청년매입임대",
-   "volume": 2460,
+   "volume": 2540,
    "tiny": false,
-   "delta": 0.034,
+   "delta": 0.033,
    "is_new": false,
    "trend": null
   },
@@ -667,33 +718,81 @@
   },
   {
    "keyword": "청년미래적금",
-   "volume": 198600,
+   "volume": 212300,
    "tiny": false,
-   "delta": -0.04,
+   "delta": 0.069,
    "is_new": false,
    "trend": null
   }
  ],
  "longtail": [
   {
+   "keyword": "서민금융",
+   "tails": [
+    {
+     "keyword": "서민금융지원센터",
+     "volume": 3630
+    },
+    {
+     "keyword": "서민금융대출",
+     "volume": 2040
+    },
+    {
+     "keyword": "서민금융지원",
+     "volume": 720
+    }
+   ]
+  },
+  {
    "keyword": "자동차세",
    "tails": [
     {
      "keyword": "자동차세납부조회",
-     "volume": 36310
+     "volume": 54500
     },
     {
      "keyword": "자동차세금",
-     "volume": 7360
+     "volume": 8110
     }
    ]
+  },
+  {
+   "keyword": "연말정산간소화",
+   "tails": [
+    {
+     "keyword": "연말정산간소화서비스",
+     "volume": 10500
+    },
+    {
+     "keyword": "연말정산간소화조회",
+     "volume": 290
+    }
+   ]
+  },
+  {
+   "keyword": "공공임대주택",
+   "tails": [
+    {
+     "keyword": "공공임대아파트",
+     "volume": 3360
+    },
+    {
+     "keyword": "공공임대아파트보증금대출",
+     "volume": 130
+    },
+    {
+     "keyword": "공공임대주택대출",
+     "volume": 120
+    }
+   ],
+   "root": "공공임대"
   },
   {
    "keyword": "국민연금",
    "tails": [
     {
      "keyword": "국민연금계산법",
-     "volume": 670
+     "volume": 630
     }
    ]
   },
@@ -702,15 +801,15 @@
    "tails": [
     {
      "keyword": "문화누리카드사용처",
-     "volume": 104400
+     "volume": 112900
     },
     {
      "keyword": "문화누리카드온라인",
-     "volume": 19950
+     "volume": 21680
     },
     {
      "keyword": "문화누리카드잔액",
-     "volume": 16470
+     "volume": 17820
     }
    ]
   },
@@ -719,15 +818,32 @@
    "tails": [
     {
      "keyword": "근로장려금대상",
-     "volume": 28580
+     "volume": 29620
     },
     {
      "keyword": "근로장려금신청방법",
-     "volume": 7490
+     "volume": 6860
     },
     {
      "keyword": "근로장려금조건",
-     "volume": 2860
+     "volume": 2790
+    }
+   ]
+  },
+  {
+   "keyword": "연말정산",
+   "tails": [
+    {
+     "keyword": "연말정산미리보기",
+     "volume": 168900
+    },
+    {
+     "keyword": "연말정산기간",
+     "volume": 70600
+    },
+    {
+     "keyword": "연말정산소득공제",
+     "volume": 19450
     }
    ]
   },
@@ -736,50 +852,32 @@
    "tails": [
     {
      "keyword": "K패스교통카드",
-     "volume": 47790
+     "volume": 46720
     },
     {
      "keyword": "K패스환급",
-     "volume": 14820
+     "volume": 14340
     },
     {
      "keyword": "K패스등록",
-     "volume": 7410
+     "volume": 7020
     }
    ]
-  },
-  {
-   "keyword": "연말정산미리보기",
-   "tails": [
-    {
-     "keyword": "연말정산기간",
-     "volume": 59400
-    },
-    {
-     "keyword": "연말정산소득공제",
-     "volume": 18430
-    },
-    {
-     "keyword": "연말정산환급금조회",
-     "volume": 16300
-    }
-   ],
-   "root": "연말정산"
   },
   {
    "keyword": "실업급여조건",
    "tails": [
     {
      "keyword": "실업급여계산기",
-     "volume": 106900
+     "volume": 106100
     },
     {
      "keyword": "실업급여신청",
-     "volume": 77100
+     "volume": 76900
     },
     {
      "keyword": "실업급여신청방법",
-     "volume": 42000
+     "volume": 41800
     }
    ],
    "root": "실업급여"
@@ -789,15 +887,15 @@
    "tails": [
     {
      "keyword": "종부세기준",
-     "volume": 58400
+     "volume": 55500
     },
     {
      "keyword": "종부세계산기",
-     "volume": 16210
+     "volume": 14080
     },
     {
      "keyword": "종부세환급",
-     "volume": 320
+     "volume": 310
     }
    ]
   },
@@ -806,15 +904,15 @@
    "tails": [
     {
      "keyword": "부가세신고기간",
-     "volume": 19030
+     "volume": 21810
     },
     {
      "keyword": "부가세신고",
-     "volume": 4540
+     "volume": 4810
     },
     {
      "keyword": "부가세계산법",
-     "volume": 2600
+     "volume": 2710
     }
    ],
    "root": "부가세"
@@ -822,53 +920,53 @@
  ],
  "excluded": [
   {
-   "keyword": "부동산",
-   "volume": 656300,
+   "keyword": "엔비디아주가",
+   "volume": 1236600,
+   "reason": "제외어 '주가'"
+  },
+  {
+   "keyword": "유럽증시",
+   "volume": 653170,
    "reason": "주제 밖"
   },
   {
+   "keyword": "부동산",
+   "volume": 647300,
+   "reason": "주제 밖"
+  },
+  {
+   "keyword": "종합주가지수",
+   "volume": 510100,
+   "reason": "제외어 '주가'"
+  },
+  {
+   "keyword": "뉴욕증시",
+   "volume": 427200,
+   "reason": "주제 밖"
+  },
+  {
+   "keyword": "다우나스닥",
+   "volume": 398220,
+   "reason": "제외어 '나스닥'"
+  },
+  {
+   "keyword": "나스닥다우지수",
+   "volume": 285570,
+   "reason": "제외어 '나스닥'"
+  },
+  {
    "keyword": "대출계산기",
-   "volume": 284400,
+   "volume": 275100,
    "reason": "주제 밖"
   },
   {
    "keyword": "퇴직금계산기",
-   "volume": 269800,
+   "volume": 272100,
    "reason": "주제 밖"
   },
   {
    "keyword": "이자계산기",
-   "volume": 168900,
-   "reason": "주제 밖"
-  },
-  {
-   "keyword": "위하고",
-   "volume": 166100,
-   "reason": "주제 밖"
-  },
-  {
-   "keyword": "AI",
-   "volume": 162600,
-   "reason": "주제 밖"
-  },
-  {
-   "keyword": "시급계산기",
-   "volume": 150600,
-   "reason": "주제 밖"
-  },
-  {
-   "keyword": "꿀알바",
-   "volume": 127900,
-   "reason": "주제 밖"
-  },
-  {
-   "keyword": "건강보험",
-   "volume": 112900,
-   "reason": "주제 밖"
-  },
-  {
-   "keyword": "소상공인정책자금",
-   "volume": 110300,
+   "volume": 168600,
    "reason": "주제 밖"
   }
  ]
